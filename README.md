@@ -15,7 +15,7 @@ A computer-vision-based inventory management application built using Python, YOL
 - Automatic inventory updates.
 - Flask-based web dashboard and SQLite storage.
 
-**[Explore Repository →](https://github.com/arunkishan2205/Smart-Refrigerator-Management-System)**
+**[Explore Repository →](https://github.com/arunkishankumar/Smart-Refrigerator-Management-System)**
 
 ## Technical Skills
 
